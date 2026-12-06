@@ -1,0 +1,5 @@
+GPU,Method,ms / image
+Tesla T4,XingGAN (base),79.6
+Tesla T4,XingGAN + Ω (full),96.4
+Tesla T4,XingGAN + Ω (no_prior),98.0
+Tesla T4,XingGAN + Ω (no_vis),99.6

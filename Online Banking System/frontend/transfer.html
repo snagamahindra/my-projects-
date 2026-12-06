@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfer Money - Online Banking System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <h2>Online Banking System</h2>
+            <button id="logout">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="transfer-container">
+            <h1>Transfer Money</h1>
+            <form id="transferForm">
+                <div class="form-group">
+                    <label for="fromAccount">From Account</label>
+                    <select id="fromAccount" name="fromAccount" required>
+                        <option value="">Select an account</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="toAccount">To Account Number</label>
+                    <input type="text" id="toAccount" name="toAccount" placeholder="Enter recipient account number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="amount">Amount</label>
+                    <input type="number" id="amount" name="amount" step="0.01" min="0" placeholder="0.00" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" placeholder="Transfer description (optional)"></textarea>
+                </div>
+
+                <button type="submit" class="btn">Transfer Now</button>
+                <a href="dashboard.html" class="btn-secondary">Cancel</a>
+            </form>
+
+            <div id="transferStatus"></div>
+        </div>
+    </div>
+
+    <script src="js/transfer.js"></script>
+</body>
+</html>

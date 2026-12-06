@@ -1,0 +1,10 @@
+check,ours,reference,result
+1a Hidden source: masked L1 lower than XingGAN,0.16115998834524198,0.18852065019417574,PASS
+1b Hidden source: masked LPIPS lower than XingGAN,0.4191825288199933,0.577806713361809,PASS
+1c Hidden source: masked L1 lower than inpainting baseline,0.16115998834524198,0.20675776189512013,PASS
+1d Hidden source: masked LPIPS lower than inpainting baseline,0.4191825288199933,0.575710065884416,PASS
+2a Visible source: SSIM not worse than XingGAN (tol 0.005),0.7380759716033936,0.7317284345626831,PASS
+2b Visible source: LPIPS not worse than XingGAN (tol 0.005),0.30376488390316986,0.4078746056516223,PASS
+3 Hidden source: identity similarity not lower than XingGAN (tol 0.005),0.7166485787449952,0.3680460038001954,PASS
+"4a Ablation: full beats ""no colour prior"" (masked L1, hidden)",0.16115998834524198,0.16649410507591117,PASS
+"4b Ablation: full beats ""no missing-region map"" (masked L1, hidden)",0.16115998834524198,0.16292570163838185,PASS

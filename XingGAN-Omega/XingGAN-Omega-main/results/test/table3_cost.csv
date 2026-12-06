@@ -1,0 +1,3 @@
+Model,Trainable parameters,Training,Inference (ms / image)
+XingGAN (frozen base),0 (generator: 44.84 M),3.00 h on one Tesla T4 (trained in the TRAIN notebook),79.6
+XingGAN + Ω (ours),"870,771",2.07 h on one Tesla T4 (+ 4.15 h for the ablation variants),96.4

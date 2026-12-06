@@ -1,0 +1,4 @@
+variant,steps,best_step,val_score,val_xinggan,improvement_pct,train_hours
+full,8000,8000,0.2444,0.2773,11.8776,2.0742
+no_prior,8000,8000,0.2525,0.2773,8.9634,2.074
+no_vis,8000,8000,0.2457,0.2773,11.3965,2.076

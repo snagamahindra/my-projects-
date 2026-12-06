@@ -1,0 +1,8 @@
+stage,minutes,hours
+data + keypoints + pairs,104.4,1.74
+base generator,180.6,3.01
+plug-in training,9.0,0.15
+total (whole notebook),703.6,11.73
+evaluation,8.2,0.14
+figures,0.2,0.0
+graphs,0.1,0.0

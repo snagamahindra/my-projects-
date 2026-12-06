@@ -1,0 +1,11 @@
+Source,Comparison,Metric,Mean difference,95% CI,n pairs,Verdict
+visible,XingGAN + Ω (full) − XingGAN (base),SSIM (higher better),0.0063,"[0.0059, 0.0069]",1178,Ω better
+visible,XingGAN + Ω (full) − XingGAN (base),LPIPS (lower better),-0.1041,"[-0.1058, -0.1022]",1178,Ω better
+visible,XingGAN + Ω (full) − XingGAN (base),ID sim (higher better),0.3675,"[0.3625, 0.3723]",1178,Ω better
+hidden,XingGAN + Ω (full) − XingGAN (base),SSIM (higher better),0.0133,"[0.0127, 0.0138]",1178,Ω better
+hidden,XingGAN + Ω (full) − XingGAN (base),LPIPS (lower better),-0.1033,"[-0.1050, -0.1015]",1178,Ω better
+hidden,XingGAN + Ω (full) − XingGAN (base),ID sim (higher better),0.3486,"[0.3436, 0.3532]",1178,Ω better
+hidden,XingGAN + Ω (full) − XingGAN (base),Masked L1 (lower better),-0.0274,"[-0.0290, -0.0257]",1177,Ω better
+hidden,XingGAN + Ω (full) − XingGAN (base),Masked LPIPS (lower better),-0.1586,"[-0.1629, -0.1542]",1177,Ω better
+hidden,XingGAN + Ω (full) − OpenCV inpainting + XingGAN (two-stage),Masked L1 (lower better),-0.0456,"[-0.0492, -0.0421]",1177,Ω better
+hidden,XingGAN + Ω (full) − OpenCV inpainting + XingGAN (two-stage),Masked LPIPS (lower better),-0.1565,"[-0.1613, -0.1518]",1177,Ω better

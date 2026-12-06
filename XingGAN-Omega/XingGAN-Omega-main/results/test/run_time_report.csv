@@ -1,0 +1,7 @@
+stage,minutes,hours
+data + keypoints + pairs,2.4,0.04
+test evaluation (metrics),29.5,0.49
+speed + tables,0.4,0.01
+images,0.7,0.01
+graphs,0.1,0.0
+total (whole notebook),36.3,0.6
